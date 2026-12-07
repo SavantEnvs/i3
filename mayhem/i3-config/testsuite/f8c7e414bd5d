@@ -1,0 +1,9 @@
+font -misc-fixed-medium-r-normal--13-120-75-75-C-70-iso10646-1
+
+bindsym $binding_symbol $command
+
+bindsym m mode some-mode
+mode some-mode {
+    bindsym a nop
+    bindsym b mode default
+}

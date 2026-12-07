@@ -1,0 +1,6 @@
+font -misc-fixed-medium-r-normal--13-120-75-75-C-70-iso10646-1
+
+bindsym 1 workspace 1: eggs
+bindsym Mod4+Shift+1 workspace 11: tomatoes
+
+include $var

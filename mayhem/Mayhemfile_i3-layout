@@ -1,0 +1,10 @@
+project: savantenvs/i3
+target: i3-layout
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/i3-layout/testsuite
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_layout
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,5 @@
+assign [class="^Chrome"] 4
+assign [class="^Chrome"] workspace number 3
+assign [class="^Chrome"] named workspace
+assign [class="^Chrome"] "quoted named workspace"
+assign [class="^Chrome"] → "quoted named workspace"

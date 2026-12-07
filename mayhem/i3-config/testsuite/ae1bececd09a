@@ -1,0 +1,43 @@
+font -misc-fixed-medium-r-normal--13-120-75-75-C-70-iso10646-1
+
+bar {
+    # Start a default instance of i3bar which does not provide
+    # workspace buttons.
+    # Additionally, i3status will provide a statusline.
+    status_command i3status --bar
+
+    output HDMI1
+    output HDMI2
+
+    tray_output LVDS1
+    tray_output HDMI2
+    tray_padding 0
+    position top
+    mode dock
+    font Terminus
+    workspace_buttons no
+    workspace_min_width 30
+    binding_mode_indicator no
+    verbose yes
+    socket_path /tmp/foobar
+
+    colors {
+        background #ff0000
+        statusline   #00ff00
+        focused_background #cc0000
+        focused_statusline #cccc00
+        focused_separator  #0000cc
+
+        focused_workspace   #4c7899 #285577 #ffffff
+        active_workspace    #333333 #222222 #888888
+        inactive_workspace  #333333 #222222 #888888
+        urgent_workspace    #2f343a #900000 #ffffff
+        binding_mode        #abc123 #123abc #ababab
+    }
+
+    # old syntax for compatibility with i3-gaps
+    height 50
+    # new syntax: top right bottom left
+    #             y   width height x
+    padding 4px 2px 4px 2px
+}

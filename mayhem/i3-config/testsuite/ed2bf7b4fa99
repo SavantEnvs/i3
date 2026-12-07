@@ -1,0 +1,5 @@
+workspace 3 output VGA-1
+workspace "4: output" output VGA-2
+workspace bleh output LVDS1/I_1
+# See #3646
+workspace foo output a b c "a b c"

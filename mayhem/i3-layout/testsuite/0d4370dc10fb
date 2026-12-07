@@ -1,0 +1,29 @@
+// vim:ts=4:sw=4:et
+{
+    "border": "pixel",
+    "floating": "auto_off",
+    "layout": "splitv",
+    "type": "con",
+    "nodes": [
+        {
+            "border": "pixel",
+            "floating": "auto_off",
+            "geometry": {
+               "height": 318,
+               "width": 566,
+               "x": 0,
+               "y": 0
+            },
+            "name": "zsh",
+            "percent": 0.833333,
+            "swallows": [
+               {
+                 "class": "^URxvt$",
+                 "instance": "^IRC$"
+               }
+            ],
+            "type": "con"
+        }
+    ]
+}
+

@@ -1,0 +1,4 @@
+bar {
+    output LVDS-1
+    unknown qux
+}

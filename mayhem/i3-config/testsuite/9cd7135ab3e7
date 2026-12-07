@@ -1,0 +1,2 @@
+for_window [tiling_from=typo] nop typo
+for_window [tiling_from="typo"] nop typo

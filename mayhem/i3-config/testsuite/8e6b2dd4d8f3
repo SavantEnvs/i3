@@ -1,0 +1,4 @@
+exec geeqie
+exec --no-startup-id /tmp/foo.sh
+exec_always firefox
+exec_always --no-startup-id /tmp/bar.sh

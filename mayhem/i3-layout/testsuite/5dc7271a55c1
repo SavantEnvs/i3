@@ -1,0 +1,18 @@
+{
+    "layout": "splith",
+    "nodes": [
+        {
+            "percent": 0.2,
+            "marks": ["left_mark"],
+            "swallows": [
+                { "class": "^left$" }
+            ]
+        },
+        {
+            "percent": 0.8,
+            "swallows": [
+                { "class": "^right$" }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+font -misc-fixed-medium-r-normal--13-120-75-75-C-70-iso10646-1
+
+for_window [instance=__i3-test-window] floating enable, border pixel 1

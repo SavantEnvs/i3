@@ -1,0 +1,12 @@
+new_window 1pixel
+new_window normal
+new_window none
+default_border 1pixel
+default_border normal
+default_border none
+new_float 1pixel
+new_float normal
+new_float none
+default_floating_border 1pixel
+default_floating_border normal
+default_floating_border none

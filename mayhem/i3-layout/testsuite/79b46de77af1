@@ -1,0 +1,19 @@
+{
+    "layout": "splitv",
+    "nodes": [
+        {
+            "swallows": [
+                {
+                    "class": "top"
+                }
+            ]
+        },
+        {
+            "swallows": [
+                {
+                    "class": "bottom"
+                }
+            ]
+        }
+    ]
+}

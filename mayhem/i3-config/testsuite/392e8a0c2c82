@@ -1,0 +1,4 @@
+assign [class="class" window_type="some_type"] workspace 1
+assign [class="class" window_type="some_type"] output 1
+for_window [class="class" window_type="some_type"] workspace 1
+no_focus [class="class" window_type="some_type"] workspace 1

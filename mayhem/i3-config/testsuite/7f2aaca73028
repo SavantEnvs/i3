@@ -1,0 +1,4 @@
+mode "yo" {
+    bindsym x resize shrink left
+    unknown qux
+}

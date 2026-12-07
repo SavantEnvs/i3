@@ -1,0 +1,2 @@
+set $vartest special title
+for_window [title="$vartest"] border none
